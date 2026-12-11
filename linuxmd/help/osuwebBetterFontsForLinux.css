@@ -1,0 +1,21 @@
+@-moz-document url-prefix("https://osu.ppy.sh/") {
+/* Importamos la fuente 'Inter' con grosores medio, seminegrita y negrita */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap');
+
+:root {
+    /* Si la página bloquea Google Fonts por CSP, usará 'Segoe UI' o 'Roboto' en su versión seminegrita */
+    --font-family-sans-serif: 'Inter', 'Segoe UI', Roboto, 'Ubuntu', sans-serif !important;
+}
+
+body {
+    font-family: var(--font-family-sans-serif) !important;
+    font-weight: 500 !important; /* Le da un grosor medio para que no se vea delgada */
+    -webkit-font-smoothing: antialiased; /* Suaviza los bordes en navegadores Chromium/Firefox */
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reforzamos los encabezados e impresiones destacadas */
+h1, h2, h3, h4, h5, h6, strong, b {
+    font-weight: 700 !important;
+}
+}

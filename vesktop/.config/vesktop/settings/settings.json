@@ -144,7 +144,7 @@
             "enabled": false
         },
         "CustomIdle": {
-            "enabled": false,
+            "enabled": true,
             "idleTimeout": 0,
             "remainInIdle": false
         },
@@ -608,6 +608,9 @@
         },
         "VesktopPatches": {
             "enabled": true
+        },
+        "EditUsers": {
+            "enabled": false
         }
     },
     "uiElements": {
@@ -624,6 +627,7 @@
         "authenticated": false,
         "url": "https://api.vencord.dev/",
         "settingsSync": false,
-        "settingsSyncVersion": 1795466377187
-    }
+        "settingsSyncVersion": 1796915357953
+    },
+    "disableBackgroundOptimization": true
 }
